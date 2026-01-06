@@ -1,0 +1,1 @@
+main = mapM_ (putStrLn . show) [8, 1, 3]

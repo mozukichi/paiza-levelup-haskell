@@ -1,0 +1,1 @@
+main = getLine >>= mapM_ putStrLn . words
